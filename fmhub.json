@@ -1,0 +1,6 @@
+{
+  "what": "Orrery is a generative solar-system instrument. Seed a sky and shape its planets, moons and orbits into evolving drones, textures and melodies.",
+  "author": "XWAVE Art",
+  "kinds": ["synth"],
+  "play": "https://xwaveart.github.io/orrery-fm1/emu/"
+}
