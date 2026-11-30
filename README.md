@@ -1,5 +1,7 @@
 # Orrery
 
+**[Play Orrery in your browser](https://xwaveart.github.io/orrery-fm1/emu/)**
+
 A generative cinematic ambient solar-system drone instrument for the [M-VAVE FM-1](https://www.m-vave.com/).
 
 This manual is for **firmware v17**: [Orrery v17 download](https://github.com/XWAVEart/orrery-fm1/releases/tag/v17)
