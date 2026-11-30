@@ -1,0 +1,22 @@
+name: List firmware on mutant.cloud
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published firmware release tag
+        required: true
+        default: v16
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: konsumer/mutantcloud@ba27971f4f4c7e9aae4c5d05e4dd3fe27c5ea08d
+        with:
+          tag: ${{ inputs.tag || github.event.release.tag_name }}
+          name: Orrery
+          devices: fm1
