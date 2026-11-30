@@ -1,4 +1,4 @@
-# Orrery v16 license notices
+# Orrery v17 license notices
 
 Orrery is a generative instrument by XWAVE Art. The download contains the firmware binary.
 

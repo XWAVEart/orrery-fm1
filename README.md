@@ -2,9 +2,9 @@
 
 A generative cinematic ambient solar-system drone instrument for the [M-VAVE FM-1](https://www.m-vave.com/).
 
-This manual is for **firmware v16**: [Orrery v16 download](https://github.com/XWAVEart/orrery-fm1/releases/tag/v16)
-(sha256 `3a3a40a714c04682c7a9fb5e7ac15468730b9b70a7e11584573fe9d213de14b2`).
-On-screen names in this file are the ones v16 actually shows.
+This manual is for **firmware v17**: [Orrery v17 download](https://github.com/XWAVEart/orrery-fm1/releases/tag/v17)
+(sha256 `3d51f2bb1fb3e61fb4156e1c51466dafa2fcb43f859390c458bb849486c13c7d`).
+On-screen names in this file apply to v17.
 
 ## What it is
 
@@ -69,7 +69,7 @@ From stock, with the unit on and connected:
 
 ```sh
 cd /path/to/fm1-base
-.venv/bin/python tools/fm1_install.py /path/to/orrery-v16.fwsc
+.venv/bin/python tools/fm1_install.py /path/to/orrery-v17.fwsc
 ```
 
 It prints the package identity (`FM-1_9900`) and the device identity, then asks `Install? Do not unplug the FM-1 while writing. [y/N]`. Type `y`. Do not unplug or switch off until it says `done`. That can take several minutes. If the connection is cut off, run the same command again to finish.
@@ -426,7 +426,7 @@ The SETTINGS list and the 64-slot library are in this firmware and work as descr
 
 XWAVE Art lets anyone download, install, and use the Orrery firmware and its browser emulator for free, including to make, perform, record, and commercially release music. That grant covers XWAVE Art's own material. Third-party components keep their own licenses.
 
-The full notices for v16 are on the [Orrery license notices page](https://xwaveart.github.io/orrery-fm1/licenses/). In short:
+The full notices for v17 are on the [Orrery license notices page](https://xwaveart.github.io/orrery-fm1/licenses/). In short:
 
 - The platform code comes from [fm1-base](https://github.com/charlesvestal/fm1-base), and the device build uses [felucca-bsp](https://github.com/hugelton/felucca-bsp). Their MPL 2.0 components are covered by the linked source revisions.
 - The 5x7 screen glyph patterns are credited to M-VAVE's FM1 Open, whose app source is GPLv3 with an SDK linking exception.

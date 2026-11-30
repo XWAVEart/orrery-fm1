@@ -7,7 +7,7 @@ on:
       tag:
         description: Published firmware release tag
         required: true
-        default: v16
+        default: v17
 permissions:
   contents: read
   id-token: write
