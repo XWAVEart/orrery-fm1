@@ -2,6 +2,10 @@
 
 Orrery is a generative instrument by XWAVE Art. The download contains the firmware binary.
 
+## Free use of Orrery
+
+XWAVE Art grants everyone permission, free of charge, to download, install, and use Orrery firmware and its browser emulator, including to create, perform, record, and commercially release music. This grant applies to XWAVE Art’s own material. Third-party components remain under their respective licenses.
+
 ## Firmware and browser emulator
 
 - The platform code in these builds comes from [fm1-base](https://github.com/charlesvestal/fm1-base/tree/7932dff6f1474cc8c3420e0df75eb75879e47319). The device build uses [felucca-bsp](https://github.com/hugelton/felucca-bsp/tree/f869dfa8dc3c081f040407e370d303349e4444d5). The linked revisions provide the source for the components covered by [MPL 2.0](MPL-2.0.txt). See also the [platform credits and component notices](https://github.com/charlesvestal/fm1-base/blob/7932dff6f1474cc8c3420e0df75eb75879e47319/LICENSING.md).
